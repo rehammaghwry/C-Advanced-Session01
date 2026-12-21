@@ -36,6 +36,7 @@ namespace C__Advanced_Session01
                 if (!item.IsExpired)
                     return item.Value;
 
+
                 items.Remove(key);       
             }
             return default;

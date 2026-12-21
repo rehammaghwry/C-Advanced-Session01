@@ -22,6 +22,7 @@ namespace C__Advanced_Session01
                 //Q2: Write a generic class Container<T> with Add and Get methods.
                 Containerr<int> i1 = new Containerr<int>();
                 i1.Value = 10;
+
                 Console.WriteLine(i1.Value);
                 #endregion
                 #region q3

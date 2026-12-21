@@ -10,6 +10,7 @@ namespace C__Advanced_Session01
 
         public int Count => items.Count;
 
+
         public void Add(T item) => items.Add(item);
 
         public T Get(int index)
